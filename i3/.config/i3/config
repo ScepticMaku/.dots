@@ -198,9 +198,6 @@ bindsym Mod1+q exec xdotool click 2
 
 # Launch Apps
 
-# Launch Discord
-bindsym $mod+n exec vesktop
-
 # Launch Glide
 bindsym $mod+b exec /opt/glide/glide
 
