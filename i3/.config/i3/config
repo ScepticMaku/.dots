@@ -251,17 +251,23 @@ bindsym $mod+r mode "resize"
 #         status_command i3status
 # }
 
-# Startup Apps
+# Startup Apps & Commands
 
+# ----- Apps ------
 # Polybar
 exec_always --no-startup-id ~/.config/polybar/launch.sh
-# Redshift
-# exec_always --no-startup-id redshift -l 14:120
 
-# Run commands on startup
+# Obsidian
+exec_always --no-startup-id obsidian
+
+# Redshift
+exec_always --no-startup-id redshift -l 14:120
+
+# ----- Commands -----
+# Run mount commands on startup
 exec_always --no-startup-id udisksctl mount -b /dev/sda2
 
-bindsym --release XF86PowerOff exec systemctl suspend
+# bindsym --release XF86PowerOff exec systemctl suspend
 
 # Set the cursor theme
 exec_always --no-startup-id xrdb -merge ~/.Xresources
@@ -270,5 +276,5 @@ exec_always --no-startup-id xrdb -merge ~/.Xresources
 exec_always --no-startup-id xset -dpms
 
 # Xrandr
-exec_always /home/markj/.local/bin/fix-display.sh
+# exec_always /home/markj/.local/bin/fix-display.sh
 
